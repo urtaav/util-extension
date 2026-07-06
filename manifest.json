@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Topographic Dashboard",
+  "version": "2.0",
+  "description": "New tab dashboard with topographic background, clock, weather, dev quotes, system info, and HN trending",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": ["geolocation"],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://api.quotable.io/*",
+    "https://hacker-news.firebaseio.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; connect-src 'self' https://api.open-meteo.com https://api.quotable.io https://hacker-news.firebaseio.com; font-src 'self' https://fonts.gstatic.com; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; img-src 'self' data:"
+  }
+}
